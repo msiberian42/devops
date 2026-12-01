@@ -18,3 +18,16 @@ Docker обеспечивает упаковку приложений в кон�
 
 ### Задача 2: Распределённый кеш * (необязательная)
 
+**Разработчикам вашей компании понадобился распределённый кеш для организации хранения временной информации по сессиям пользователей. Вам необходимо построить Redis Cluster, состоящий из трёх шард с тремя репликами.**
+
+Создаем три ВМ в yandex cloud и поднимаем на них кластер:
+
+<img width="917" height="70" alt="image" src="https://github.com/user-attachments/assets/a81667b2-aca8-4adb-bb71-db82ad53df1a" />
+
+<img width="923" height="205" alt="image" src="https://github.com/user-attachments/assets/47d211b8-e3b8-4435-8379-fca43f37ac69" />
+
+<img width="587" height="272" alt="image" src="https://github.com/user-attachments/assets/b8e9af2b-5fec-42a2-9dba-7c0db4344aec" />
+
+<img width="928" height="290" alt="image" src="https://github.com/user-attachments/assets/609cea72-f35f-410c-a80e-dff150bff15a" />
+
+<img width="455" height="110" alt="image" src="https://github.com/user-attachments/assets/81d395cb-2076-45e6-b96a-b6781fa9e56d" />
