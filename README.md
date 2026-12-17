@@ -30,4 +30,14 @@
 
 <img width="876" height="422" alt="image" src="https://github.com/user-attachments/assets/d0ef0073-a169-46cd-b0df-c3c479f761a2" />
 
+Файлы из задания:
+
+[deployment.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.3/taks_1/deployment.yaml)
+
+[multitool-pod.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.3/taks_1/multitool-pod.yaml)
+
+[service.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.3/taks_1/service.yaml)
+
+### Задание 2. Создать Deployment и обеспечить старт основного контейнера при выполнении условий
+
 
