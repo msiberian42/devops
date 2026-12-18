@@ -22,3 +22,20 @@
 
 ### Задание 2: Настройка Ingress
 
+Проверка доступности из браузера:
+
+<img width="867" height="537" alt="image" src="https://github.com/user-attachments/assets/50bcead0-1c9e-4c6d-8288-a62812951429" />
+
+<img width="887" height="422" alt="image" src="https://github.com/user-attachments/assets/226d37b3-a73a-4047-b2d3-e332abfca419" />
+
+Файлы из задания 2:
+
+[backend-service.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.4/task_2/backend-service.yaml)
+
+[backend.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.4/task_2/backend.yaml)
+
+[frontend-service.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.4/task_2/frontend-service.yaml)
+
+[frontend.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.4/task_2/frontend.yaml)
+
+[ingress.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.4/task_2/ingress.yaml)
