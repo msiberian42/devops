@@ -2,7 +2,11 @@
 
 ### Задание 1: Настройка Service (ClusterIP и NodePort)
 
+Проверка доступности внутри кластера:
 
+<img width="1112" height="442" alt="image" src="https://github.com/user-attachments/assets/4b6ffecd-6d71-46dc-809a-095305b42fc6" />
 
+<img width="785" height="100" alt="image" src="https://github.com/user-attachments/assets/b7732fa3-a3c2-4316-81c7-517997954ac0" />
 
+Проверка доступности из браузера:
 
