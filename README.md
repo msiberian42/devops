@@ -51,3 +51,6 @@
 
 Файлы из задания 2:
 
+[deployment-init.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.3/task_2/deployment-init.yaml)
+
+[service-init.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.3/task_2/service-init.yaml)
