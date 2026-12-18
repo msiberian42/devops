@@ -10,3 +10,5 @@
 
 Проверка доступности из браузера:
 
+<img width="837" height="622" alt="image" src="https://github.com/user-attachments/assets/1bd4e07b-a1cd-4dd8-888e-1b7f334c608c" />
+
