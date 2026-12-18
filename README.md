@@ -30,7 +30,7 @@
 
 <img width="876" height="422" alt="image" src="https://github.com/user-attachments/assets/d0ef0073-a169-46cd-b0df-c3c479f761a2" />
 
-Файлы из задания:
+Файлы из задания 1:
 
 [deployment.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.3/taks_1/deployment.yaml)
 
@@ -40,4 +40,14 @@
 
 ### Задание 2. Создать Deployment и обеспечить старт основного контейнера при выполнении условий
 
+**1. Создать Deployment приложения nginx и обеспечить старт контейнера только после того, как будет запущен сервис этого приложения.**
+**2. Убедиться, что nginx не стартует. В качестве Init-контейнера взять busybox.**
+
+<img width="642" height="137" alt="image" src="https://github.com/user-attachments/assets/2b0d704b-9cd1-432d-8a06-dd6edf72628b" />
+
+**3. Создать и запустить Service. Убедиться, что Init запустился.**
+
+<img width="776" height="280" alt="image" src="https://github.com/user-attachments/assets/1399fda2-1468-406e-8a51-3b8088f6e395" />
+
+Файлы из задания 2:
 
