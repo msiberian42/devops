@@ -1,11 +1,26 @@
-apiVersion: v1
-kind: Pod
+apiVersion: apps/v1
+kind: Deployment
 metadata:
-  name: multitool-client
-  labels:
-    app: multitool-client
+  name: nginx-multitool
 spec:
-  containers:
-    - name: multitool
-      image: wbitt/network-multitool:latest
-      command: ["/bin/sh", "-c", "sleep infinity"]
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nginx-multitool
+  template:
+    metadata:
+      labels:
+        app: nginx-multitool
+    spec:
+      containers:
+        - name: nginx
+          image: docker.io/library/nginx:latest
+          ports:
+            - containerPort: 80
+        - name: multitool
+          image: docker.io/wbitt/network-multitool:latest
+          env:
+            - name: HTTP_PORT
+              value: "8080"
+          ports:
+            - containerPort: 8080
