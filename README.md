@@ -27,8 +27,22 @@
 
 <img width="1030" height="330" alt="image" src="https://github.com/user-attachments/assets/69579eff-55be-45e7-8f25-47cb90ebb0a8" />
 
+**3. Продемонстрировать, что контейнер multitool может читать данные из файла в смонтированной директории, в который busybox записывает данные каждые 5 секунд.**
 
+<img width="1055" height="277" alt="image" src="https://github.com/user-attachments/assets/d59fc8ca-4b4a-4a9b-9203-ca7b835df320" />
 
+**4. Удалить Deployment и PVC. Продемонстрировать, что после этого произошло с PV. Пояснить, почему. (Используйте команду kubectl describe pv).**
 
+<img width="796" height="132" alt="image" src="https://github.com/user-attachments/assets/f6666166-4c56-400d-a1d5-aa3f389680eb" />
+
+<img width="620" height="72" alt="image" src="https://github.com/user-attachments/assets/6f270359-a842-43de-b03c-9ed57466544d" />
+
+<img width="707" height="50" alt="image" src="https://github.com/user-attachments/assets/171bec8a-d268-4f42-9406-b26e06bc4d95" />
+
+<img width="1376" height="97" alt="image" src="https://github.com/user-attachments/assets/1258295c-a08e-4446-a39a-7fed2bae1ca2" />
+
+<img width="732" height="456" alt="image" src="https://github.com/user-attachments/assets/9d48a1c0-e182-47fd-b04c-c1dcf5ce9ae6" />
+
+После удаления Deployment сначала был удалён Pod, который использовал PVC. Затем был удалён сам PVC. Поскольку PersistentVolume настроен с политикой удаления Retain, Kubernetes не удаляет PV автоматически и не освобождает его для повторного использования. Вместо этого PV переходит в состояние Released. Это означает, что PVC, к которому ранее был привязан PV, уже удалён, но том всё ещё содержит информацию о предыдущей привязке и требует ручного вмешательства администратора для повторного использования.
 
 
