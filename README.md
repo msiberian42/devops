@@ -18,3 +18,17 @@
 
 
 [Файл containers-data-exchange.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.5/containers-data-exchange.yaml)
+
+### Задание 2. PV, PVC
+
+**1. Создать Deployment приложения, состоящего из контейнеров busybox и multitool, использующего созданный ранее PVC**
+
+**2. Создать PV и PVC для подключения папки на локальной ноде, которая будет использована в поде.**
+
+<img width="1030" height="330" alt="image" src="https://github.com/user-attachments/assets/69579eff-55be-45e7-8f25-47cb90ebb0a8" />
+
+
+
+
+
+
