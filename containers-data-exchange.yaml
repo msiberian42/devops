@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: data-exchange
+  labels:
+    app: data-exchange
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: data-exchange
+
+  template:
+    metadata:
+      labels:
+        app: data-exchange
+
+    spec:
+      containers:
+        - name: busybox
+          image: docker.io/library/busybox:latest
+          command:
+            - /bin/sh
+            - -c
+            - |
+              while true; do
+                echo "$(date) - Hello from BusyBox" >> /shared/data.txt
+                sleep 5
+              done
+          volumeMounts:
+            - name: shared-data
+              mountPath: /shared
+
+        - name: multitool
+          image: docker.io/wbitt/network-multitool:latest
+          command:
+            - /bin/sh
+            - -c
+            - |
+              tail -f /shared/data.txt
+          volumeMounts:
+            - name: shared-data
+              mountPath: /shared
+
+      volumes:
+        - name: shared-data
+          emptyDir: {}
