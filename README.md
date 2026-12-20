@@ -77,6 +77,4 @@
 
 <img width="1032" height="160" alt="image" src="https://github.com/user-attachments/assets/c38b9eed-628f-4b08-a273-7ff54815ccb3" />
 
-
-
-
+[Файл sc.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.5/sc.yaml)
