@@ -61,4 +61,22 @@
 
 ### Задание 3. StorageClass
 
+**1. Создать Deployment приложения, состоящего из контейнеров busybox и multitool, использующего созданный ранее PVC.**
+
+**2. Создать SC и PVC для подключения папки на локальной ноде, которая будет использована в поде.**
+
+<img width="1096" height="177" alt="image" src="https://github.com/user-attachments/assets/48ed8d3b-43aa-432c-b7b1-98280586b440" />
+
+<img width="1251" height="247" alt="image" src="https://github.com/user-attachments/assets/ca118e43-1ad0-4e9b-9f77-acb3c528cf83" />
+
+<img width="737" height="405" alt="image" src="https://github.com/user-attachments/assets/96c674ba-12f1-49dd-b21d-affd573345f1" />
+
+<img width="895" height="377" alt="image" src="https://github.com/user-attachments/assets/6b02b554-28c0-4055-aaff-4a4b98f59d4f" />
+
+**3. Продемонстрировать, что контейнер multitool может читать данные из файла в смонтированной директории, в который busybox записывает данные каждые 5 секунд.**
+
+<img width="1032" height="160" alt="image" src="https://github.com/user-attachments/assets/c38b9eed-628f-4b08-a273-7ff54815ccb3" />
+
+
+
 
