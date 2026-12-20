@@ -17,3 +17,4 @@
 <img width="1012" height="407" alt="image" src="https://github.com/user-attachments/assets/797d0dfc-28f6-41cd-9303-934930c06dc3" />
 
 
+[Файл containers-data-exchange.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.5/containers-data-exchange.yaml)
