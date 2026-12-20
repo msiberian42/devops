@@ -1,0 +1,98 @@
+
+# StorageClass
+
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: sc-local-data
+
+provisioner: microk8s.io/hostpath
+
+reclaimPolicy: Retain
+
+parameters:
+  pvDir: /mnt/k8s-pv/sc-data
+
+volumeBindingMode: WaitForFirstConsumer
+
+---
+
+# PersistentVolumeClaim
+
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: pvc-sc-data
+
+spec:
+  accessModes:
+    - ReadWriteOnce
+
+  storageClassName: sc-local-data
+
+  resources:
+    requests:
+      storage: 1Gi
+
+---
+
+# Deployment
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: data-exchange-sc
+  labels:
+    app: data-exchange-sc
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: data-exchange-sc
+
+  template:
+    metadata:
+      labels:
+        app: data-exchange-sc
+
+    spec:
+      containers:
+
+        - name: busybox
+          image: docker.io/library/busybox:latest
+
+          command:
+            - /bin/sh
+            - -c
+            - |
+              while true; do
+                echo "$(date) - Hello from BusyBox with StorageClass" >> /shared/data.txt
+                sleep 5
+              done
+
+          volumeMounts:
+            - name: shared-storage
+              mountPath: /shared
+
+        - name: multitool
+          image: docker.io/wbitt/network-multitool:latest
+
+          command:
+            - /bin/sh
+            - -c
+            - |
+              while [ ! -f /shared/data.txt ]; do
+                sleep 1
+              done
+              exec tail -f /shared/data.txt
+
+          volumeMounts:
+            - name: shared-storage
+              mountPath: /shared
+
+      volumes:
+        - name: shared-storage
+          persistentVolumeClaim:
+            claimName: pvc-sc-data
