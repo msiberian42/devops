@@ -57,5 +57,8 @@
 
 В нашем случае используется local PersistentVolume с политикой Retain. При удалении PV Kubernetes удаляет только объект из кластера. Физическая директория и находящиеся в ней файлы не удаляются автоматически. Для удаления данных необходимо вручную удалить файлы с диска.
 
+[Файл pv-pvc.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_1.5/pv-pvc.yaml)
+
+### Задание 3. StorageClass
 
 
