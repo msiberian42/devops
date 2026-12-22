@@ -38,7 +38,20 @@
 
 **Создать пользователя с ограниченными правами (только просмотр логов и описания подов).**
 
+Команды генерации сертификатов:
 
+<img width="975" height="90" alt="image" src="https://github.com/user-attachments/assets/6e90baa5-5c3f-4c83-a404-0b656bcd2835" />
 
+<img width="642" height="312" alt="image" src="https://github.com/user-attachments/assets/abcba284-0dfb-4b99-874c-cfcd1e0f0c5c" />
+
+Проверка прав:
+
+<img width="832" height="337" alt="image" src="https://github.com/user-attachments/assets/84e2e082-abba-42b4-aecd-28cc46e61464" />
+
+<img width="1052" height="82" alt="image" src="https://github.com/user-attachments/assets/05e3c37f-3898-4511-8aa5-3639f80357fd" />
+
+<img width="692" height="85" alt="image" src="https://github.com/user-attachments/assets/bf02d671-76c9-4bf3-a672-01eda09357bb" />
+
+Файлы:
 
 
