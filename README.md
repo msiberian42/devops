@@ -15,3 +15,17 @@
 [configmap-web.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/configmap-web.yaml)
 
 [deployment.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/deployment.yaml)
+
+### Задание 2: Настройка HTTPS с Secrets
+
+**Развернуть приложение с доступом по HTTPS, используя самоподписанный сертификат.**
+
+Проверка:
+
+<img width="920" height="410" alt="image" src="https://github.com/user-attachments/assets/bf592ee6-79cf-4c01-b0cd-7c749d512e25" />
+
+<img width="807" height="610" alt="image" src="https://github.com/user-attachments/assets/ebc1f452-a84c-45de-8816-f29139c35978" />
+
+Файлы:
+
+
