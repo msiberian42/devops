@@ -28,4 +28,17 @@
 
 Файлы:
 
+[ingress-tls.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/ingress-tls.yaml)
+
+[secret-tls.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/secret-tls.yaml)
+
+[service.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/service.yaml)
+
+### Задание 3: Настройка RBAC
+
+**Создать пользователя с ограниченными правами (только просмотр логов и описания подов).**
+
+
+
+
 
