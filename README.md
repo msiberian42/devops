@@ -54,4 +54,6 @@
 
 Файлы:
 
+[role-pod-reader.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/role-pod-reader.yaml)
 
+[rolebinding-developer.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/rolebinding-developer.yaml)
