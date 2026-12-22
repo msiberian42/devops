@@ -8,7 +8,7 @@
 
 Проверка в браузере:
 
-<img width="890" height="507" alt="image" src="https://github.com/user-attachments/assets/7f84c8fb-1206-49b2-b82d-a5ca0f980016" />
+<img width="702" height="612" alt="image" src="https://github.com/user-attachments/assets/77aaa31c-fb03-4cb6-80e1-4546c2f50adf" />
 
 Файлы:
 
