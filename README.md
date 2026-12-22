@@ -12,3 +12,6 @@
 
 Файлы:
 
+[configmap-web.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/configmap-web.yaml)
+
+[deployment.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.3/deployment.yaml)
