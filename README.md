@@ -28,6 +28,9 @@
 
 Проверка:
 
-<img width="1132" height="376" alt="image" src="https://github.com/user-attachments/assets/2c77724c-b821-4f17-9d75-55b73e4f942d" />
+<img width="1145" height="121" alt="image" src="https://github.com/user-attachments/assets/be1088e3-cccb-4b3b-baf3-e6a61581b406" />
 
+<img width="1157" height="417" alt="image" src="https://github.com/user-attachments/assets/be76a36b-d192-4adc-a2f8-22b779725b8f" />
+
+<img width="870" height="296" alt="image" src="https://github.com/user-attachments/assets/5d96e6f2-a702-4659-bfe6-aac017cb8d18" />
 
