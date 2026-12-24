@@ -2,6 +2,19 @@
 
 ### Задание 1. Подготовить Helm-чарт для приложения
 
+Файлы:
+
+[Chart.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.4/Chart.yaml)
+
+[values.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.4/values.yaml)
+
+[backend-deployment.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.4/templates/backend-deployment.yaml)
+
+[backend-service.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.4/templates/backend-service.yaml)
+
+[frontend-deployment.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.4/templates/frontend-deployment.yaml)
+
+[frontend-service.yaml](https://github.com/msiberian42/devops/blob/homework_kuber_2.4/templates/frontend-service.yaml)
 
 ### Задание 2. Запустить две версии в разных неймспейсах
 
